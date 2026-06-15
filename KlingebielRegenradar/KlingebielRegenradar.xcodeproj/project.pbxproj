@@ -7,47 +7,47 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		AA010000000000000001B /* KlingebielRegenradarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA010000000000000001 /* KlingebielRegenradarApp.swift */; };
-		AA020000000000000001B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA020000000000000001 /* ContentView.swift */; };
-		AA030000000000000001B /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA030000000000000001 /* AppState.swift */; };
-		AA040000000000000001B /* RadarMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA040000000000000001 /* RadarMapView.swift */; };
-		AA050000000000000001B /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA050000000000000001 /* SidebarView.swift */; };
-		AA060000000000000001B /* WeatherCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA060000000000000001 /* WeatherCardView.swift */; };
-		AA070000000000000001B /* AlarmSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA070000000000000001 /* AlarmSectionView.swift */; };
-		AA080000000000000001B /* TimelineControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA080000000000000001 /* TimelineControlView.swift */; };
-		AA090000000000000001B /* LegendView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA090000000000000001 /* LegendView.swift */; };
-		AA100000000000000001B /* RainViewerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA100000000000000001 /* RainViewerService.swift */; };
-		AA110000000000000001B /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA110000000000000001 /* WeatherService.swift */; };
-		AA120000000000000001B /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA120000000000000001 /* NotificationService.swift */; };
-		AA130000000000000001B /* RadarFrame.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA130000000000000001 /* RadarFrame.swift */; };
-		AA140000000000000001B /* WeatherData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA140000000000000001 /* WeatherData.swift */; };
-		AA150000000000000001B /* AlarmRegion.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA150000000000000001 /* AlarmRegion.swift */; };
-		AA160000000000000001B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA160000000000000001 /* Assets.xcassets */; };
+		AA01B /* KlingebielRegenradarApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA01 /* KlingebielRegenradarApp.swift */; };
+		AA02B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA02 /* ContentView.swift */; };
+		AA03B /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA03 /* AppState.swift */; };
+		AA04B /* RadarMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA04 /* RadarMapView.swift */; };
+		AA05B /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA05 /* SidebarView.swift */; };
+		AA06B /* WeatherCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA06 /* WeatherCardView.swift */; };
+		AA07B /* AlarmSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA07 /* AlarmSectionView.swift */; };
+		AA08B /* TimelineControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA08 /* TimelineControlView.swift */; };
+		AA09B /* LegendView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA09 /* LegendView.swift */; };
+		AA10B /* RainViewerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA10 /* RainViewerService.swift */; };
+		AA11B /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11 /* WeatherService.swift */; };
+		AA12B /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA12 /* NotificationService.swift */; };
+		AA13B /* RadarFrame.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA13 /* RadarFrame.swift */; };
+		AA14B /* WeatherData.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA14 /* WeatherData.swift */; };
+		AA15B /* AlarmRegion.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA15 /* AlarmRegion.swift */; };
+		AA17B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA17 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		AA000000000000000001 /* KlingebielRegenradar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KlingebielRegenradar.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		AA010000000000000001 /* KlingebielRegenradarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KlingebielRegenradarApp.swift; sourceTree = "<group>"; };
-		AA020000000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		AA030000000000000001 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
-		AA040000000000000001 /* RadarMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarMapView.swift; sourceTree = "<group>"; };
-		AA050000000000000001 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
-		AA060000000000000001 /* WeatherCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherCardView.swift; sourceTree = "<group>"; };
-		AA070000000000000001 /* AlarmSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmSectionView.swift; sourceTree = "<group>"; };
-		AA080000000000000001 /* TimelineControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineControlView.swift; sourceTree = "<group>"; };
-		AA090000000000000001 /* LegendView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegendView.swift; sourceTree = "<group>"; };
-		AA100000000000000001 /* RainViewerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RainViewerService.swift; sourceTree = "<group>"; };
-		AA110000000000000001 /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
-		AA120000000000000001 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
-		AA130000000000000001 /* RadarFrame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarFrame.swift; sourceTree = "<group>"; };
-		AA140000000000000001 /* WeatherData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherData.swift; sourceTree = "<group>"; };
-		AA150000000000000001 /* AlarmRegion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmRegion.swift; sourceTree = "<group>"; };
-		AA160000000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		AA170000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA01 /* KlingebielRegenradarApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KlingebielRegenradarApp.swift; sourceTree = "<group>"; };
+		AA02 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		AA03 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		AA04 /* RadarMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarMapView.swift; sourceTree = "<group>"; };
+		AA05 /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		AA06 /* WeatherCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherCardView.swift; sourceTree = "<group>"; };
+		AA07 /* AlarmSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmSectionView.swift; sourceTree = "<group>"; };
+		AA08 /* TimelineControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelineControlView.swift; sourceTree = "<group>"; };
+		AA09 /* LegendView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LegendView.swift; sourceTree = "<group>"; };
+		AA10 /* RainViewerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RainViewerService.swift; sourceTree = "<group>"; };
+		AA11 /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		AA12 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		AA13 /* RadarFrame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarFrame.swift; sourceTree = "<group>"; };
+		AA14 /* WeatherData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherData.swift; sourceTree = "<group>"; };
+		AA15 /* AlarmRegion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmRegion.swift; sourceTree = "<group>"; };
+		AA16 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA17 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AA000001000000000000003 /* KlingebielRegenradar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KlingebielRegenradar.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		AA000000000000000002 /* Frameworks */ = {
+		AA000001000000000000006 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -57,80 +57,88 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		AA000000000000000010 /* KlingebielRegenradar */ = {
+		AA000001000000000000004 /* MainGroup */ = {
 			isa = PBXGroup;
 			children = (
-				AA010000000000000001 /* KlingebielRegenradarApp.swift */,
-				AA020000000000000001 /* ContentView.swift */,
-				AA030000000000000001 /* AppState.swift */,
-				AA000000000000000011 /* Views */,
-				AA000000000000000012 /* Services */,
-				AA000000000000000013 /* Models */,
-				AA160000000000000001 /* Assets.xcassets */,
-				AA170000000000000001 /* Info.plist */,
+				AA000001000000000000005 /* KlingebielRegenradar */,
+				AA000001000000000000050 /* Products */,
 			);
-			path = KlingebielRegenradar;
 			sourceTree = "<group>";
 		};
-		AA000000000000000011 /* Views */ = {
+		AA000001000000000000050 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				AA040000000000000001 /* RadarMapView.swift */,
-				AA050000000000000001 /* SidebarView.swift */,
-				AA060000000000000001 /* WeatherCardView.swift */,
-				AA070000000000000001 /* AlarmSectionView.swift */,
-				AA080000000000000001 /* TimelineControlView.swift */,
-				AA090000000000000001 /* LegendView.swift */,
-			);
-			path = Views;
-			sourceTree = "<group>";
-		};
-		AA000000000000000012 /* Services */ = {
-			isa = PBXGroup;
-			children = (
-				AA100000000000000001 /* RainViewerService.swift */,
-				AA110000000000000001 /* WeatherService.swift */,
-				AA120000000000000001 /* NotificationService.swift */,
-			);
-			path = Services;
-			sourceTree = "<group>";
-		};
-		AA000000000000000013 /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				AA130000000000000001 /* RadarFrame.swift */,
-				AA140000000000000001 /* WeatherData.swift */,
-				AA150000000000000001 /* AlarmRegion.swift */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		AA000000000000000020 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				AA000000000000000001 /* KlingebielRegenradar.app */,
+				AA000001000000000000003 /* KlingebielRegenradar.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		AA000000000000000030 /* MainGroup */ = {
+		AA000001000000000000005 /* KlingebielRegenradar */ = {
 			isa = PBXGroup;
 			children = (
-				AA000000000000000010 /* KlingebielRegenradar */,
-				AA000000000000000020 /* Products */,
+				AA01 /* KlingebielRegenradarApp.swift */,
+				AA02 /* ContentView.swift */,
+				AA03 /* AppState.swift */,
+				AA000001000000000000010 /* Views */,
+				AA000001000000000000020 /* Services */,
+				AA000001000000000000030 /* Models */,
+				AA000001000000000000040 /* Resources */,
 			);
+			path = KlingebielRegenradar;
+			sourceTree = "<group>";
+		};
+		AA000001000000000000010 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA04 /* RadarMapView.swift */,
+				AA05 /* SidebarView.swift */,
+				AA06 /* WeatherCardView.swift */,
+				AA07 /* AlarmSectionView.swift */,
+				AA08 /* TimelineControlView.swift */,
+				AA09 /* LegendView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA000001000000000000020 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AA10 /* RainViewerService.swift */,
+				AA11 /* WeatherService.swift */,
+				AA12 /* NotificationService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA000001000000000000030 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA13 /* RadarFrame.swift */,
+				AA14 /* WeatherData.swift */,
+				AA15 /* AlarmRegion.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA000001000000000000040 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AA16 /* Info.plist */,
+				AA17 /* Assets.xcassets */,
+			);
+			name = Resources;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		AA000000000000000040 /* KlingebielRegenradar */ = {
+		AA000001000000000000002 /* KlingebielRegenradar */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = AA000000000000000050 /* Build configuration list for PBXNativeTarget "KlingebielRegenradar" */;
+			buildConfigurationList = AA000001000000000000060 /* Build configuration list for PBXNativeTarget "KlingebielRegenradar" */;
 			buildPhases = (
-				AA000000000000000041 /* Sources */,
-				AA000000000000000002 /* Frameworks */,
-				AA000000000000000042 /* Resources */,
+				AA000001000000000000007 /* Sources */,
+				AA000001000000000000006 /* Frameworks */,
+				AA000001000000000000008 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -138,124 +146,84 @@
 			);
 			name = KlingebielRegenradar;
 			productName = KlingebielRegenradar;
-			productReference = AA000000000000000001 /* KlingebielRegenradar.app */;
+			productReference = AA000001000000000000003 /* KlingebielRegenradar.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		AA000000000000000060 /* Project object */ = {
+		AA000001000000000000001 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1500;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
-					AA000000000000000040 = {
+					AA000001000000000000002 = {
 						CreatedOnToolsVersion = 15.0;
 					};
 				};
 			};
-			buildConfigurationList = AA000000000000000070 /* Build configuration list for PBXProject "KlingebielRegenradar" */;
+			buildConfigurationList = AA000001000000000000070 /* Build configuration list for PBXProject "KlingebielRegenradar" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = de;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				de,
-				en,
 				Base,
 			);
-			mainGroup = AA000000000000000030 /* MainGroup */;
-			productRefGroup = AA000000000000000020 /* Products */;
+			mainGroup = AA000001000000000000004;
+			productRefGroup = AA000001000000000000050 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				AA000000000000000040 /* KlingebielRegenradar */,
+				AA000001000000000000002 /* KlingebielRegenradar */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		AA000000000000000042 /* Resources */ = {
+		AA000001000000000000008 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA160000000000000001B /* Assets.xcassets in Resources */,
+				AA17B /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		AA000000000000000041 /* Sources */ = {
+		AA000001000000000000007 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AA010000000000000001B /* KlingebielRegenradarApp.swift in Sources */,
-				AA020000000000000001B /* ContentView.swift in Sources */,
-				AA030000000000000001B /* AppState.swift in Sources */,
-				AA040000000000000001B /* RadarMapView.swift in Sources */,
-				AA050000000000000001B /* SidebarView.swift in Sources */,
-				AA060000000000000001B /* WeatherCardView.swift in Sources */,
-				AA070000000000000001B /* AlarmSectionView.swift in Sources */,
-				AA080000000000000001B /* TimelineControlView.swift in Sources */,
-				AA090000000000000001B /* LegendView.swift in Sources */,
-				AA100000000000000001B /* RainViewerService.swift in Sources */,
-				AA110000000000000001B /* WeatherService.swift in Sources */,
-				AA120000000000000001B /* NotificationService.swift in Sources */,
-				AA130000000000000001B /* RadarFrame.swift in Sources */,
-				AA140000000000000001B /* WeatherData.swift in Sources */,
-				AA150000000000000001B /* AlarmRegion.swift in Sources */,
+				AA01B /* KlingebielRegenradarApp.swift in Sources */,
+				AA02B /* ContentView.swift in Sources */,
+				AA03B /* AppState.swift in Sources */,
+				AA04B /* RadarMapView.swift in Sources */,
+				AA05B /* SidebarView.swift in Sources */,
+				AA06B /* WeatherCardView.swift in Sources */,
+				AA07B /* AlarmSectionView.swift in Sources */,
+				AA08B /* TimelineControlView.swift in Sources */,
+				AA09B /* LegendView.swift in Sources */,
+				AA10B /* RainViewerService.swift in Sources */,
+				AA11B /* WeatherService.swift in Sources */,
+				AA12B /* NotificationService.swift in Sources */,
+				AA13B /* RadarFrame.swift in Sources */,
+				AA14B /* WeatherData.swift in Sources */,
+				AA15B /* AlarmRegion.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		AA000000000000000051 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = KlingebielRegenradar/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "de.klingebiel.regenradar";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		AA000000000000000052 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = KlingebielRegenradar/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "de.klingebiel.regenradar";
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
-		AA000000000000000071 /* Debug */ = {
+		AA000001000000000000080 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -274,7 +242,7 @@
 				CLANG_WARN_INFINITE_RECURSION = YES;
 				CLANG_WARN_INT_CONVERSION = YES;
 				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
 				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
@@ -312,10 +280,11 @@
 			};
 			name = Debug;
 		};
-		AA000000000000000072 /* Release */ = {
+		AA000001000000000000090 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
@@ -334,7 +303,7 @@
 				CLANG_WARN_INFINITE_RECURSION = YES;
 				CLANG_WARN_INT_CONVERSION = YES;
 				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_CYCLE = YES;
 				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
 				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
 				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
@@ -365,23 +334,73 @@
 			};
 			name = Release;
 		};
+		AA000001000000000000100 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KlingebielRegenradar/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.klingebiel.regenradar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA000001000000000000110 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = KlingebielRegenradar/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = de.klingebiel.regenradar;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		AA000000000000000050 /* Build configuration list for PBXNativeTarget "KlingebielRegenradar" */ = {
+		AA000001000000000000070 /* Build configuration list for PBXProject "KlingebielRegenradar" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AA000000000000000051 /* Debug */,
-				AA000000000000000052 /* Release */,
+				AA000001000000000000080 /* Debug */,
+				AA000001000000000000090 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		AA000000000000000070 /* Build configuration list for PBXProject "KlingebielRegenradar" */ = {
+		AA000001000000000000060 /* Build configuration list for PBXNativeTarget "KlingebielRegenradar" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AA000000000000000071 /* Debug */,
-				AA000000000000000072 /* Release */,
+				AA000001000000000000100 /* Debug */,
+				AA000001000000000000110 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -389,5 +408,5 @@
 /* End XCConfigurationList section */
 
 	};
-	rootObject = AA000000000000000060 /* Project object */;
+	rootObject = AA000001000000000000001 /* Project object */;
 }
